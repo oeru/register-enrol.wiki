@@ -5,7 +5,7 @@
     2a. enter a password to log in, or 
     2b. request a password recovery
     If not, the Learner can 
-    2c. register a new account for their email, presented with forms for a username, Full Name (first and surname), Password, and Country of origin 
+    2c. register a new account for their email, presented with forms for a username, First Name, Surname, Password, and Country of origin 
     1. register an account on the Course Multisite as a pre-requisite for enrolling for any OERU course, and then,
     2. enroll for the specific course.
 
