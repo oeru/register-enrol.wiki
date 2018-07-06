@@ -11,7 +11,7 @@
 
 Of course, the enrolling could be done implicitly here, when the user completes their registration by redirecting the user to the course site with an "enrol this user for this course" variable set.
 
-2. A Learner is already registered on the Course site and wants to enrol in a course. They go to the course page and click on the "Enrol" button. They are directed to a page which
+2. A Learner is already registered on the Course multisite and wants to enrol in a course. They go to the course page and click on the "Enrol" button. They are directed to a page which
   - if they are not logged in - asks them to log in (or register if they haven't previously done so) and, having done so, redirects them to the course front page with the "enrol this user for this course" variable set, doing so implicitly.
   - if they're already logged in - redirects them to the same page with the "enrol this user in this course" variable set - and the site displays a "you are enrolled "
 
