@@ -12,8 +12,8 @@
 Of course, the enrolling could be done implicitly here, when the user completes their registration by redirecting the user to the course site with an "enrol this user for this course" variable set.
 
 2. A Learner is already registered on the Course Multisite and wants to enrol in a course. They go to the course page and click on the "Enrol" button. They are directed to a page which
-  - if they are not logged in - asks them to log in (or register if they haven't previously done so) and, having done so, redirects them to the course front page with the "enrol this user for this course" variable set, doing so implicitly.
-  - if they're already logged in - redirects them to the same page with the "enrol this user in this course" variable set - and the site displays a "you are enrolled "
+  - if they are not logged in - asks them to log in (or register if they haven't previously done so) and, having done so, presents radio button options for cohort or self-study redirects them to the course front page with the "enrol this user for this course" variable set, doing so implicitly.
+  - if they're already logged in - presents radio button options for cohort or self-study options than redirects them to the same page with the "enrol this user in this course" variable set - and the site displays a "you are enrolled "
 
 3. A learner wants to see what courses she's enrolled in and goes to the user profile page (e.g. by clicking the "person" icon in the menu or a "my account" link). The page shows her a list of courses for which she's enrolled (including the date enrolled) and provides an "unenrol" button for each (which if clicked, will ask "are you sure"). The page will also offer a link to view other available courses (or perhaps a list of courses currently available on the Course site, in which the learner can enrol)
 
