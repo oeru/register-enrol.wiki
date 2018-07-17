@@ -8,7 +8,7 @@
      1. If the register form is selected, the user sees a popup register form with first & last names, username (constructed from first.last, made lowercase), display name (first last, uppercase), email, country, and password. 
   1. If they are logged in, their avatar and name are shown, and if they click on the link, they get a pop-up menu allowing them to either log out or access their profile.
 1. The user will see instructional/confirmation windows after 
-  1. failing to add a known email for password recovery "You 
+  1. failing to add a valid email for password recover - "You have entered an invalid email address" (handed in JS)
   1. successfully requesting a password reset link - "If your email belongs to a registered user, we have sent you an email with a link to set a new password for that user. If you do not receive an email, check your spam folder. If not there, did you register with a different email address?" 
   1. failing to submit well formatted/required values in registration - "Your registration requires the following..."
   1. successfully registering - "You have successfully registered"
@@ -46,3 +46,15 @@
   * confirm password
 * Enrol:
   * select from "next cohort" or "free range, at your own pace"
+
+### User Object:
+
+If logged in:
+
+* user id
+* username
+* display name
+* profile link
+* avatar link 
+* current context: none or Course ID, Course Name, enrolment status. If enrolled, date of enrolment
+
