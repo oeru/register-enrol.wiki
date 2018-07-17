@@ -64,7 +64,11 @@ If logged in:
 * user id
 * username
 * display name
+* first name 
+* last name
+* country
 * profile link
 * avatar link 
 * current context: none or Course ID, Course Name, enrolment status. If enrolled, date of enrolment
 
+This is passed as an array to JS with each page load to allow it to create the relevant forms. 
