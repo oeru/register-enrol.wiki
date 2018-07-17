@@ -46,6 +46,16 @@
   * confirm password
 * Enrol:
   * select from "next cohort" or "free range, at your own pace"
+* Profile:
+  * first name
+  * last name
+  * username (defaulting to first.last, lower case, no spaces)
+  * display name (showing first + last names by default, edit to override - spaces allowed)
+  * country
+  * email
+  * password
+  * confirm password
+  * link to full WordPress profile
 
 ### User Object:
 
