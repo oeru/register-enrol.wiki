@@ -32,6 +32,9 @@
 * Login:
   * email
   * password
+* Session Expired, Login again:
+  * email
+  * password
 * Register:
   * first name
   * last name
