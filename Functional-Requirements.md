@@ -5,7 +5,7 @@
   1. If not logged in, there's a "Login/Register" link (with person icon) which displays a popup menu with links to the login form for existing users and the registration form for new users. 
      1. If the login form is selected, the user sees a popup login form requesting email and password, with a "recover password" option. 
      1. If selected the password recovery form requests the user's email followed by "submit" [todo: include option for anti-spam measures in this form]. 
-     1. If the register form is selected, the user sees a popup register form with First & last names, Display name, username, email, country, and password. 
+     1. If the register form is selected, the user sees a popup register form with first & last names, username (constructed from first.last, made lowercase), display name (first last, uppercase), email, country, and password. 
   1. If they are logged in, their avatar and name are shown, and if they click on the link, they get a pop-up menu allowing them to either log out or access their profile.
 1. The user will see instructional/confirmation windows after 
   1. failing to add a known email for password recovery "You 
@@ -33,9 +33,9 @@
   * email
   * password
 * Register:
-  * username (no spaces)
   * first name
   * last name
+  * username (defaulting to first.last, lower case, no spaces)
   * display name (showing first + last names by default, edit to override - spaces allowed)
   * country
   * email
